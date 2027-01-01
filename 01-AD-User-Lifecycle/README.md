@@ -29,7 +29,7 @@ Implemented a structured Organisational Unit (OU) hierarchy and Role-Based Acces
 * Confirmed OU structure and group nesting in Active Directory Users and Computers (`dsa.msc`).
 * Verified offboarded account shows disabled state and holds no department permissions.
 
-<!-- Uncomment once screenshots are uploaded to ./screenshots/
+
 ![OU Structure](./screenshots/01-ou-structure.png)
 ![Disabled Account](./screenshots/02-disabled-user.png)
--->
+
