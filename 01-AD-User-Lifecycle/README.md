@@ -12,7 +12,7 @@ Permissions are never assigned directly to individual user accounts. Users are p
 ## What I Built
 - **OU Hierarchy (`Corp` root):** Created a dedicated `Corp` root OU (with *Protect container from accidental deletion* enabled) to separate company objects from default AD containers and keep Group Policy targeting predictable:
   ```text
-  lab.local
+  blackra1n.local
   └── Corp
       ├── Computers
       │   ├── Laptops
