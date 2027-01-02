@@ -1,6 +1,6 @@
 # Project 1: Active Directory User Lifecycle & RBAC
 
-**Status:** Verified on VMware Workstation Pro (`DC01` — Windows Server 2025, domain `lab.local`)  
+**Status:** Verified on VMware Workstation Pro (`DC01` — Windows Server 2025, domain `blackra1n.local`)  
 **Tooling:** Active Directory Users and Computers (`dsa.msc`)  
 **Focus:** 1st Line IT Support — OU design, AGDLP/RBAC group nesting, and auditable user lifecycle workflows.
 
@@ -33,9 +33,9 @@ Permissions are never assigned directly to individual user accounts. Users are p
 
     | Name | Username | Initial OU | Global Group | Description / Ticket |
     | :--- | :--- | :--- | :--- | :--- |
-    | Sarah Jenkins | `sjenkins` | `Corp\Users\Finance` | `GG_Finance_Staff` | `Onboarded - Ticket INC-1001` |
-    | David Lee | `dlee` | `Corp\Users\HR` | `GG_HR_Staff` | `Onboarded - Ticket INC-1002` |
-    | Mark Hill | `mhill` | `Corp\Users\Sales` | `GG_Sales_Staff` | `Onboarded - Ticket INC-1003` |
+    | Sarah Jenkins | `s.jenkins` | `Corp\Users\Finance` | `GG_Finance_Staff` | `Onboarded - Ticket INC-1001` |
+    | David Lee | `d.lee` | `Corp\Users\HR` | `GG_HR_Staff` | `Onboarded - Ticket INC-1002` |
+    | Mark Hill | `m.hill` | `Corp\Users\Sales` | `GG_Sales_Staff` | `Onboarded - Ticket INC-1003` |
 
   - **Cross-Department Transfer (`mhill`):** Moved `Mark Hill` from `Corp\Users\Sales` to `Corp\Users\Finance`, removed `GG_Sales_Staff` to prevent privilege creep, added `GG_Finance_Staff`, updated `Department` to `Finance`, and logged `Moved Sales to Finance - REQ-1052` in `Description`.
   - **Offboarding (`dlee`):** Disabled and quarantined `David Lee` using the documented checklist below rather than deleting the account, preserving audit history and file ownership records.
